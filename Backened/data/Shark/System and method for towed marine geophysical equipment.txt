@@ -1,0 +1,137 @@
+Abstract
+A system comprises towed marine geophysical equipment, adapted for towing through a body of water; and a surface covering, comprising a textural attribute of shark skin, attached to the marine geophysical equipment. A method comprises towing marine geophysical equipment having a surface covering, comprising a textural attribute of shark skin, attached thereto.
+
+Background/Summary
+CROSS-REFERENCES TO RELATED APPLICATIONS
+
+(1) The present application is a divisional of U.S. patent application Ser. No. 12/798,110 filed on Mar. 30, 2010, which claims the benefit of U.S. Provisional Application No. 61/215,138 filed on May 1, 2009, the entire disclosures of which are incorporated herein by reference.
+
+BACKGROUND OF THE INVENTION
+
+(1) 1. Field of the Invention
+
+(2) This invention relates generally to the field of geophysical prospecting. More particularly, the invention relates to the field of marine geophysical surveys.
+
+(3) 2. Description of the Related Art
+
+(4) In the oil and gas industry, geophysical prospecting is commonly used to aid in the search for and evaluation of subterranean formations. Geophysical prospecting techniques yield knowledge of the subsurface structure of the earth, which is useful for finding and extracting valuable mineral resources, particularly hydrocarbon deposits such as oil and natural gas. Well-known techniques of geophysical prospecting include seismic and electromagnet surveys. The resulting geophysical data are processed to yield information relating to the geologic structure and properties of the subterranean formations in the area being surveyed.
+
+(5) In a marine seismic survey, seismic energy sources are used to generate a seismic signal which, after propagating into the earth, is at least partially reflected by subsurface seismic reflectors. Such seismic reflectors typically are interfaces between subterranean formations having different elastic properties, specifically sound wave velocity and rock density, which lead to differences in acoustic impedance at the interfaces. The reflected seismic energy is detected by seismic sensors (also called seismic receivers) and recorded.
+
+(6) The appropriate seismic sources for generating the seismic signal in marine seismic surveys typically include a submerged seismic source towed by a ship and periodically activated to generate an acoustic wavefield. The seismic source generating the wavefield is typically an air gun or a spatially-distributed array of air guns.
+
+(7) The appropriate types of seismic sensors typically include particle velocity sensors (typically, geophones) and water pressure sensors (typically, hydrophones) mounted within a towed seismic streamer (also know as a seismic cable). Seismic sensors are commonly deployed in sensor arrays within the streamer.
+
+(8) Seismic sources, seismic streamers, and other attached equipment are towed behind survey vessels, attached by cables. The seismic sources and seismic streamers may be positioned in the water by attached equipment, such as deflectors and cable positioning devices (also known as “birds”).
+
+(9) Another technique of geophysical prospecting is an electromagnetic survey. Electromagnetic sources and receivers include electric sources plus magnetic sources and receivers. The electric and magnetic receivers can include multi-component receivers to detect horizontal and vertical electric signal components and horizontal and vertical magnetic signal components. In some electromagnetic surveys, the sources and receivers are towed through the water, possibly along with other equipment. The electromagnetic sources and receivers are sometimes towed in streamers, as described above for the seismic receivers.
+
+(10) Unfortunately, marine organisms adhere to nearly everything that moves through water for significant periods of time, including towed geophysical equipment. This adherence of marine organisms is known as “bio-fouling”. Bio-fouling is conventionally conceived of in terms of barnacles, but also includes the growth of mussels, oysters, algae, tubeworms, slime, and other marine organisms.
+
+(11) Thus, a need exists for a system and a method for protecting towed geophysical equipment in marine geophysical surveys, especially towed streamers and equipment attached thereto, from bio-fouling. A need also exists for a system and method for reducing drag resistance on the towed geophysical equipment.
+
+BRIEF SUMMARY OF THE INVENTION
+
+(12) The invention is a system and a method for gathering marine geophysical data. In one embodiment, the invention is a system comprising marine geophysical equipment, adapted for towing through a body of water, and a surface covering, comprising a textural attribute of shark skin, attached to the marine geophysical equipment. In another embodiment, the invention is a method comprising towing marine geophysical equipment having a surface covering, comprising a textural attribute of shark skin, attached thereto.
+
+Description
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+(1) The invention and its advantages may be more easily understood by reference to the following detailed description and the attached drawings, in which:
+
+(2) FIG. 1 is a schematic plan view of marine geophysical survey equipment used with towed streamers;
+
+(3) FIG. 2 is a schematic side view of marine geophysical survey equipment used with towed streamers;
+
+(4) FIG. 3 is a schematic plan view of geophysical equipment attached to a streamer;
+
+(5) FIG. 4 is a schematic side view of geophysical equipment attached under a streamer;
+
+(6) FIG. 5 is a schematic perspective view of an embodiment of a surface covering of the invention;
+
+(7) FIG. 6 is a schematic perspective view of an embodiment of a surface covering of the invention;
+
+(8) FIG. 7 is a schematic perspective view of an embodiment of a surface covering of the invention; and
+
+(9) FIG. 8 is a schematic plan view of another embodiment of a surface covering of the invention.
+
+(10) While the invention will be described in connection with its preferred embodiments, it will be understood that the invention is not limited to these. On the contrary, the invention is intended to cover all alternatives, modifications, and equivalents that may be included within the scope of the invention, as defined by the appended claims.
+
+DETAILED DESCRIPTION OF THE INVENTION
+
+(11) The invention is a system and a method for gathering marine geophysical data while protecting towed marine geophysical equipment from bio-fouling. Consequently, the invention is also a system and method for gathering marine geophysical data while reducing drag on the towed marine geophysical equipment. The following discussion of the invention will be illustrated in terms of towed streamers, but this is not a limitation of the invention. Any form of geophysical equipment that can and is towed through the water is considered appropriate for application of the present invention.
+
+(12) Sharks are one of the few creatures in the ocean that do not have other marine organisms adhering to them. Shark skin is not smooth, but has a rough, uneven texture. This rough texture prevents settlement of invertebrate larvae. Thus, inclusion of characteristic textural attributes of rough shark skin on the surface of towed streamer equipment, comprising streamer jackets along with all associated hardware and peripheral devices, will prevent or reduce invertebrate settlement in a similar way. In addition, a reduction in drag of streamers with jackets with this surface will occur when towed through the water.
+
+(13) Shark skin comprises tiny scales, embedded in the shark skin. The shark scales resemble tiny shark teeth in both appearance and structure, comprising an outer layer of enamel, dentine, and a central pulp cavity. These shark scales contain tiny spines or bristles that protrude from the scale surface to form tiny ridge-like structures parallel to the swimming direction. The area between these ridges further define tiny longitudinal grooves, which result in water moving more efficiently over the shark skin surface than it would if shark scales were smooth.
+
+(14) Over smooth surfaces, fast-moving water begins to break up into turbulent vortices, or eddies, in part because the water flowing at the surface of an object moves slower than water flowing further away from the object. This difference in water speed causes the faster water to form eddies. Over the rough shark skin surface, however, channeling the water through the grooves between the ridges decreases the friction of the water flowing along the shark's body. The grooves are so closely shaped that they prevent eddies from coming into contact with the surface of the shark's moving body, thus reducing the amount of drag.
+
+(15) Several factors appear to help prevent marine organisms from being able to adhere to shark skin. The rough surface texture of shark skin reduces the available surface area for marine organisms to adhere to. Marine organisms such as mussels and barnacles make some of the strongest natural adhesives known, but their glue can only penetrate so far into the rough surface of the shark scales, preventing them from sticking well. Additionally, the organisms cannot fit in the grooves and cannot balance on top of the ridges.
+
+(16) Still further, the accelerated water flow at a shark skin's surface reduces eddy formation, thereby reducing the contact time that potential fouling organisms have to adhere. The grooves reinforce the direction of flow by channeling it. Forcing water through the narrow grooves speeds up the slower water at the shark skin's surface. Conversely, the grooves pull faster water closer toward the shark's surface so that the faster water mixes with the slower water, reducing the speed differential. Finally, the grooves divide up the sheet of water flowing over the shark's surface so that any turbulence created results in smaller, rather than larger, vortices.
+
+(17) Using coverings, comprising a textural attribute of shark skin, for towed geophysical equipment will allow the equipment to be towed through the water with higher energy efficiency by auto-cleaning marine parasites from their surface and reducing friction drag. Reduction of bio-fouling will result in less production time lost to cleaning or replacing towed geophysical equipment, reduce work boat exposure hours, and reduce cable drag resulting in a reduction of fuel costs. Additionally, the reduced eddy formation at the equipment surfaces will lead to quieter towing, a great benefit in geophysical surveying.
+
+(18) FIGS. 1 and 2 show the typical types of towed marine geophysical equipment that can benefit by employment of various embodiments of the apparatus and method of the invention. FIG. 1 is a schematic plan view (not drawn to scale) of marine geophysical survey equipment that could be used with towed streamers. In this particular embodiment, the invention is illustrated by seismic streamers, receivers, and sources, but this is not a limitation of the invention. Any form of towed geophysical equipment, especially including electromagnetic streamers, receivers, and sources, is appropriate for use with the invention.
+
+(19) The towed marine geophysical equipment is generally designated by reference numeral 10. A seismic vessel 11 tows seismic sources 12 and seismic streamers 13. Although only two seismic sources 12 and three seismic streamers 13 are shown, this number is just for illustrative purposes only. Typically, there can be more seismic sources 12 and many more seismic streamers 13. The seismic sources 12 and the seismic streamers 13 are connected to the seismic vessel 11 by cables 14. The cables 14 are typically further connected to devices such as deflectors 15 that spread apart the seismic streamers 13. FIG. 1 shows that the seismic streamers 13 may have equipment attached inline or around the streamers 13. The attached equipment can be, by way of example, in-line mounted position control devices 16, such as depth control devices or lateral control devices, as well as acoustic units and retriever units (not shown). The attached equipment also can be, by way of example, sensors of various types, such as depth sensors.
+
+(20) FIG. 2 is a schematic side view (not drawn to scale) of marine geophysical survey equipment, including towed streamers. The side view in FIG. 2 corresponds to the plan view of the towed marine geophysical equipment shown in FIG. 1.
+
+(21) The seismic vessel 11 tows seismic sources 12 and seismic streamers 13 under the water surface 20. The seismic sources 12 primarily comprise floats 21 and air guns 22, but may also have equipment such as, for example, near-field sensors (hydrophones) 23 attached adjacent the air guns 22. FIG. 2 shows that the seismic streamers 13 may have additional equipment attached below the streamers 13. The attached equipment can be, by way of example, suspended position control devices 24 and suspended sensors 25, as well as acoustic units and retriever units (not shown).
+
+(22) FIGS. 3 and 4 show close-up views of the seismic equipment attached to the seismic streamer in FIGS. 1 and 2, respectively. FIG. 3 is a schematic plan view (not drawn to scale) of seismic equipment attached to a seismic streamer.
+
+(23) Surface coverings 30, comprising a textural attribute of shark skin, are attached to the towed marine seismic equipment 10. The surface coverings 30 are described in more detail in FIGS. 5 to 8, below. In one embodiment, the surface covering 30 is shown covering a portion of the inline position control devices 16 or the seismic streamer 13. These configurations of the surface covering 30 shown here in FIGS. 3 and 4 are for illustrative purposes only and are not meant to limit the invention. The surface covering 30 of the invention can be configured in any appropriate manner and attached in any appropriate manner to any appropriate portion of the towed marine seismic equipment 10.
+
+(24) FIG. 4 is a schematic side view (not drawn to scale) of seismic equipment attached under a seismic streamer. As in FIG. 3 above, the surface covering 30 is shown attached to the towed marine seismic equipment 10. The surface coverings 30 are shown attached to appropriate portions of the suspended position control devices 24, suspended sensors 25 or seismic streamers 13. Other configurations of the surface covering 30 are possible and compatible with the invention.
+
+(25) The surface coverings 30 of the invention include, but are not limited to, coverings attached to the surface of the equipment 10, coatings applied to the surface of the equipment 10, and modifications made to the surface of the equipment 10.
+
+(26) FIGS. 5 to 8 show various embodiments of the surface coverings of the invention that comprise shark skin textures. A surface covering 30 is shown with surface elements 50 embedded. FIGS. 5 to 7 are schematic perspective views of embodiments of surface coverings of the invention. In each of FIGS. 5 to 7, the pattern of surface elements 50 embedded in the surface covering 30 is designed to comprise textural attributes of shark skin that contribute to prevention of bio-fouling and reduction of drag.
+
+(27) In FIG. 5, the surface elements 50 are arranged in a random pattern on the surface covering 30. In this embodiment, the random pattern of surface elements 50 displayed provides an undulating surface texture to the surface covering 30. This uneven texture results in an ability to prevent marine organisms from adhering. In FIG. 6, the surface elements 50 are arranged in a regular, fully populated pattern on the surface covering 30. In this embodiment, the texture on the surface covering 30 resulting from the regular pattern of surface elements 50 replicates the dimensions of the scales on shark skin. This textural attribute also replicates the shark skin's ability to prevent marine organisms from adhering. It is anticipated that the embodiments shown in FIG. 5 and FIG. 6 will also, to some extent, reduce drag resistance. In FIG. 7, the surface elements 50 are arranged in a regular diamond pattern on the surface covering 30. The diamond shaped clusters 70 of surface elements 50 replicate the dimensioning, size, and shape of scales on shark skin. The pattern of diamond shaped clusters 70 of surface elements 50 replicates the scaled texture of shark skin and this textural attribute replicates shark skin's ability to reduce bio-fouling and drag resistance.
+
+(28) The textural attributes from the particular patterns of surface elements 50 and resulting textures of the surface coverings 30 illustrated in FIGS. 5 to 7 are not intended to be limitations of the invention. Any textural pattern that comprises a textural attribute of shark skin is an appropriate embodiment of the invention.
+
+(29) FIG. 8 is a schematic plan view of another embodiment of a surface covering of the invention. In this embodiment, the surface elements 50 covering the surface covering 30 are more particularly designed to replicate the textural attribute of shark skin scales. The surface elements 50 themselves are dimensioned and positioned to replicate the size and spacing of the scales in shark skin. Thus, the pattern of surface elements 50 in FIG. 8 replicates the textural attribute of scaled shark skin. In a further embodiment, the surface elements 50 additionally have parallel ridges 81, with accompanying parallel groves 82. The ridges 81 and grooves 82 are dimensioned and positioned to replicate the size and spacing of the ridges and grooves on the scales on shark skin, more closely replicating the textural attributes of shark skin texture. By appropriate attachment of the surface covering 30 to the equipment 10 (shown in FIGS. 3 and 4), the ridges 81 and grooves 82 are arranged to be aligned generally parallel to the direction of water flow, designated by arrow 83. Thus, this textural attribute replicates the shark skin's ability to reduce bio-fouling and drag resistance.
+
+(30) It should be understood that the preceding is merely a detailed description of specific embodiments of this invention and that numerous changes, modifications, and alternatives to the disclosed embodiments can be made in accordance with the disclosure here without departing from the scope of the invention. The preceding description, therefore, is not meant to limit the scope of the invention. Rather, the scope of the invention is to be determined only by the appended claims and their equivalents.
+
+Claims
+1. Marine geophysical equipment, comprising a surface covering that comprises surface elements, wherein the surface elements replicate a textural attribute configured to reduce bio-fouling, wherein the surface elements are arranged in a random pattern on the surface covering to provide an undulating surface texture to the surface covering.
+
+2. The equipment of claim 1, wherein the marine geophysical equipment comprises at least one device selected from the group consisting of: a marine seismic source, a marine electromagnetic receiver, a marine electromagnetic source, and any combination thereof.
+
+3. The equipment of claim 1, wherein the surface covering comprises a modification of a surface of the marine geophysical equipment.
+
+4. The equipment of claim 1, wherein the surface covering fully covers the marine geophysical equipment.
+
+5. The equipment of claim 1, wherein the surface covering comprises a coating applied to a surface of the marine geophysical equipment.
+
+6. The equipment of claim 5, wherein the coating fully coats the surface of the marine geophysical equipment.
+
+7. The equipment of claim 1, wherein either the surface elements or the pattern of surface elements replicate the dimensions of scales on shark skin.
+
+8. The equipment of claim 1, wherein the surface elements further comprise parallel ridges and grooves.
+
+9. A method for gathering marine geophysical data, comprising: adapting a surface of marine geophysical equipment so that the surface comprises a surface covering that comprises surface elements, wherein the surface elements replicate a textural attribute configured to reduce bio-fouling, wherein the surface elements are arranged in a random pattern on the surface covering to provide an undulating surface texture to the surface covering; and towing the marine geophysical equipment through a body of water.
+
+10. The method of claim 9, wherein the marine geophysical equipment comprises at least one device selected from the group consisting of: a marine seismic source, a marine electromagnetic receiver, a marine electromagnetic source, and any combination thereof.
+
+11. The method of claim 9, wherein the surface covering comprises a modification of a surface of the marine geophysical equipment.
+
+12. The method of claim 9, wherein the surface covering fully covers the marine geophysical equipment.
+
+13. The method of claim 9, wherein the surface covering comprises a coating applied to a surface of the marine geophysical equipment.
+
+14. The method of claim 9, wherein the surface covering comprises surface elements in a pattern providing a textural attribute of an uneven surface texture.
+
+15. The method of claim 14, wherein either the surface elements or the pattern of surface elements replicate the dimensions of scales on shark skin.
+
+16. The method of claim 14, wherein the surface elements further comprise parallel ridges and grooves.
+
+17. The method of claim 9, wherein the marine geophysical equipment is an inline position control device.
+
+18. Marine geophysical equipment, comprising a surface covering comprising surface elements in a pattern to reduce bio-fouling, wherein the surface elements are arranged in a random pattern to provide an undulating surface and texture on the surface covering, and wherein the marine geophysical equipment is an inline position control device.

@@ -1,0 +1,119 @@
+Abstract
+The self-cleaning and sterilizing medical tube may include a combination of an endotracheal tube or a tracheostomy tube and a suction catheter that decreases the tendency of mucus and bacteria to adhere to the inner surfaces of the thereof. The medical tube may have a hydrophobic surface exhibiting the lotus effect, which may be formed either by femtosecond laser etching or by a coating of poly (ethylene oxide). Alternatively, the medical tube may be formed with a photocatalyst incorporated therein or have a lumen coated with a photocatalyst. The medical tube may also have a light source and a fiberoptic bundle mounted thereon, the optical fibers extending into the lumen to illuminate the photocatalyst.
+
+Background/Summary
+CROSS-REFERENCE TO RELATED APPLICATION
+
+This application is a continuation-in-part of U.S. patent application
+
+Ser. No. 11/785,592, filed on Apr. 18, 2007, now pending.
+
+(1) BACKGROUND OF THE INVENTION
+
+(2) 1. Field of the Invention
+
+(3) The present invention relates to medical tubes, and particularly to any type of self-cleaning and sterilizing medical tube.
+
+(4) 2. Description of the Related Art
+
+(5) In human beings, mucociliary action regulates the flow of mucus across the layers of epithelial cells within air passages. For example, when a person experiences breathing difficulty or occlusion, an endotracheal tube is often inserted within the person's air passage. The endotracheal tube, however, interferes with the cilia of the epithelial cells, thus disrupting the mucociliary action. This often causes the accumulation of mucus about or within the endotracheal tube. This accumulation of mucus not only occludes the endotracheal tube passage, but can result in the accumulation and adhesion of bacteria and other microbes to the endotracheal tube, with resulting pulmonary infections.
+
+(6) Suction catheters are typically provided, either separately or in combination with the endotracheal tube, for removal of the accumulated mucus. Although the function of the suction catheter is to remove the mucus, excess mucus may adhere to the surface of the suction catheter, which results in impaired functioning thereof and may result in unwanted mucus remaining on the endotracheal tube. This may result in contamination of both the suction catheter and the endotracheal tube and in the inefficient operation of one or both. Furthermore, while a suction catheter is effective in removing watery mucous, the suction catheter is ineffective at removing mucous that has collected and dried on the wall of the endotracheal tubing, or on the catheter itself. Similar problems exist in other types of medical tubes, such as intravenous catheters, peritoneal tubing for dialysis, drainage, and irrigation.
+
+(7) Thus, self-cleaning and sterilizing medical tubes solving the aforementioned problems are desired.
+
+(8) SUMMARY OF THE INVENTION
+
+(9) The self-cleaning and sterilizing medical tubes decrease the tendency of mucus and bacteria to adhere to the inner surfaces of the tubes. The typical medical tube defines a lumen for maintaining a passageway. The medical tube is made from a flexible nano-composite polymer, such as polyvinyl chloride or silicone rubber, the lower portion of the tube being adapted for passage or usage as desired.
+
+(10) Exemplary of a medical tube is an endotracheal tube and suction catheter. The suction catheter is a flexible tube made from the same material as an endotracheal tube, and can be passed through the lumen of the endotracheal tube while still leaving room for the passage of air through the endotracheal tube in an annular passage around the catheter. A fitting may be attached to the upper end of the catheter equipped with various ports so that the catheter may alternatively be connected to a vacuum source to provide suction, an irrigation port for lavage, for passage of an endoscope, etc.
+
+(11) The inner surfaces of the suction catheter and the endotracheal tube may be made self-cleaning and sterilizing several different ways. The inner surfaces may be provided with a "lotus effect" either by laser etching the tubing and catheter, or a mold used to form the tubing and catheter, with a femtosecond laser, or by coating the tubing with a hydrophobic material that produces the same effect. The lotus effect refers to the structure of the lotus leaf, which is covered with tiny pillars. Water drops are carried up the pillars, form a spherical shape, and fall down the pillars, carrying away any accumulated dirt. The same surface effect can be achieved with laser etching, or by applying certain hydrophobic coatings, such as poly (ethylene oxide).
+
+(12) Alternatively, the inner surfaces of the medical tube may be coated with a photocatalytic material with antimicrobial properties when exposed to ultraviolet light or the photocatalytic material may be incorporated into the polymeric material of the tube during manufacture thereof. Such photocatalytic materials may include titanium oxide, silicon oxide, zinc oxide, zirconium oxide, cadmium sulfate, metal oxides or combinations thereof. A light source, such as a light emitting diode (LED), which may be a UV LED, is attached to an upper portion of the medical tube. Light emitted by the light source is carried by a fiberoptic bundle. The fibers pass through the tube and illuminate the photocatalytic material in one of two ways.
+
+(13) In a first embodiment, an uncoated portion of the fibers extends axially within the lumen of the endotracheal tube, emitting light radially. In this embodiment, the lumen is lined with a UV reflective barrier and the photocatalytic material is transparent. In a second embodiment, the fibers are coated, but terminate at different lengths, providing point sources that are directed radially inward into the lumen of the endotracheal tube. The photocatalytic material need not be transparent in this embodiment. In either embodiment, the lumen of the suction catheter is also coated with a photocatalytic material or incorporated therein. The suction catheter is positioned outside the endotracheal tube when not in use, and may be exposed to UV or solar visible light externally and/or intraluminally.
+
+(14) Self-cleaning results from decreased adherence of biomatter to the walls of the endotracheal tube and suction catheter upon exposure to UV light, by the photocatalytic production of substances toxic to bacteria and other microbes, and/or by exposure to UV radiation at wavelengths known to exhibit antimicrobial activity (185 nm, 254 nm, and 265 nm). It should be understood that these are preferred wavelengths, and that any wavelength may be utilized, including wavelengths from the ultraviolet spectra, the visible light spectra, or any other suitable spectra.
+
+(15) When the coating is selected from the group consisting of titanium oxide, silicon oxide, zinc oxide, zirconium oxide, cadmium sulfate, other metal oxides and combinations thereof, ultraviolet light is used to actuate the photocatylitic material. When these substances are doped with nitrogen or sulfur, visible light is used. As an alternative to the coating, the endotracheal tube and the suction catheter may be formed from material that incorporates the photocatylitic material, thus forming a composite material. This allows both the endotracheal tube and the suction catheter to exhibit the same antibacterial effects, but without the need of an additional coating, as the photocatalytic material is already incorporated therein.
+
+(16) The endotracheal tube and suction catheter may also be made self-cleaning and sterilizing by a combination of the hydrophobic surface and the fiberoptic-photocatalytic coatings, if desired. The scope of the present invention also extends to a tracheostomy tube, which has the same appearance and structure as the endotracheal tube, but is shorter in length, being designed for insertion into a tracheostomy stoma below the larynx.
+
+(17) These and other features of the present invention will become readily apparent upon further review of the following specification and drawings.
+
+Description
+(1) BRIEF DESCRIPTION OF THE DRAWINGS
+
+(2) FIG. 1 is an environmental perspective view of a self-cleaning and sterilizing endotracheal tube according to the present invention.
+
+(3) FIG. 2 is an environmental perspective view of the self-cleaning and sterilizing endotracheal tube according to the present invention with a suction catheter inserted therein.
+
+(4) FIG. 3 is a partial perspective view of the self-cleaning and sterilizing endotracheal tube according to the present invention, broken away and partially in section to show details of the invention.
+
+(5) FIG. 4 is an environmental perspective view of an alternative embodiment of the self-cleaning and sterilizing endotracheal tube according to the present invention.
+
+(6) FIG. 5A is a partial perspective view of the endotracheal tube of FIG. 4, broken away and partially in section to show details thereof.
+
+(7) FIG. 5B shows a partial, microscopic view of a hydrophobic surface formed on the inner surfaces of the endotracheal tube and suction catheter according to an embodiment of the present invention.
+
+(8) Similar reference characters denote corresponding features consistently throughout the attached drawings.
+
+(9) DETAILED DESCRIPTION OF THE PREFERRED EMBODIMENTS
+
+(10) The present invention is directed towards a self-cleaning and sterilizing medical tube, such as, a combination endotracheal tube and suction catheter 10 that decreases the tendency of mucus and bacteria to adhere to the inner surfaces of the endotracheal tube and the suction catheter.
+
+(11) As best shown in FIG. 2, the combination 10 includes an endotracheal tube 32 and a suction catheter 18. As shown in FIG. 1, a fitting may be attached to the suction catheter with ports for connection of a vacuum tube 14 (which may have a fluted gripping surface 46) for the application of suction, an irrigation tube 12 for lavage, and an endotracheal tube adapter for insertion of an endoscope or other device through the catheter. The endotracheal tube 32 has a lower portion adapted for insertion into a patient's trachea and defines a lumen for maintaining patentcy of the patient's airways. The diameter of the endotracheal tube lumen is large enough to permit passage of the suction catheter 14 therethrough and maintain the passage of air through an annular passage between the catheter 14 and the endotracheal tube 32.
+
+(12) In the exemplary embodiment depicted in the figures, suction catheter 14 and lower portion 32 are formed from flexible nano-composite polymers, which will be comfortable for the patient, and which will not degrade or corrode in the presence of bodily fluids. Such materials may include polyvinyl chloride or silicone rubber. Further, as best shown in FIG. 1, the lower end of the endotracheal tube 32 is beveled, allowing for easy and comfortable insertion within the patient's trachea, the lower end 30 of the suction catheter 18 extending through the lower end of endotracheal tube 32. It should be understood that the endotracheal tube may be shaped, sized or formed from materials adapted for use in maintaining the patient's airways, and that the scope of the present invention also extends to a tracheostomy tube, which has the same structure as the endotracheal tube 32, but is shorter in length, being adapted for insertion through a tracheosotmy stoma below the larynx.
+
+(13) The endotracheal tube 32 may be made self-cleaning and sterilizing by providing both the outer surface 32 or the inner surface 44 of the tube 32 defining the lumen with a hydrophobic surface. Similarly, the suction catheter 18 may be made self-cleaning and sterilizing by providing both the outer surface 18 and the inner surface 34 defining the lumen of the suction catheter 18 with a hydrophobic surface in order to reduce the tendency of mucus and bacteria to adhere thereto.
+
+(14) Such a hydrophobic surface may be formed to exhibit the "lotus effect." The lotus effect refers to the structure of the lotus leaf, which is covered with tiny pillars. Water drops are carried up the pillars, form a spherical shape, and fall down the pillars, carrying away any accumulated dirt. Such a surface is shown in the microscopic view of FIG. 58, with alternating rows of peaks 60 and valleys 62 defining the pillars. The hydrophobic surface may be formed by laser etching the outer surfaces as well as the interior surfaces 44 and 34 of the tube 32 and the catheter 18, respectively, with a femtosecond laser forming perpendicular lines, or by shaping a mold for extrusion or injection molding of the tube 32 and catheter 18 with femtosecond laser pulses. Alternatively, the hydrophobic surface may be formed by coating the inner surfaces 44 and 34 with a hydrophobic material, such as poly (ethylene oxide), which forms chains of polymer defining the pillars in the lumens of the endotracheal tube 32 and suction catheter 18.
+
+(15) Alternatively, the outer and inner surfaces, either individually or jointly, may be coated with a photocatalytic material with antimicrobial properties when exposed to ultraviolet light, or other selective ranges of electromagnetic radiation. Such antibacterial coating materials may include, for example, titanium oxide, silicon oxide, zinc oxide, zirconium oxide, cadmium sulfate, other metal oxides or combinations thereof. It is well known that doping the above materials with nitrogen or sulfur allows for photocatalysis thereof in the presence of solar or visible light. It should be understood that the photocatalytic surface may be combined with the hydrophobic surface of FIG. 5B.
+
+(16) As will be described below, a light source is provided for activating the photocatalytic material. When the coating is selected from the group consisting of titanium oxide, silicon oxide, zinc oxide, zirconium oxide, cadmium sulfate, other metal oxides and combinations thereof, ultraviolet light is used to actuate the photocatylitic material. When these substances are doped with nitrogen or sulfur, visible light is used. As an alternative to the coating, endotracheal tube 32 and suction catheter 18 may be formed from material that incorporates the photocatalytic material, thus forming a composite material. This allows both the endotracheal tube 32 and the suction catheter 18 to exhibit the same antibacterial effects, but without the need of an additional coating, as the photocatalytic material is already incorporated therein.
+
+(17) In order to provide for photocatalysis within the endotracheal tube 32, an illumination source 22 is mounted to the exterior of the endotracheal tube 32 by a bracket attached to the tube 32 by an arm extending from an upper portion of the tube 32. The illumination source 22 may comprise an LED. The illumination source 22 may comprise a source of ultraviolet light, such as one or more ultraviolet light emitting diodes. The illumination source may further comprise a light source capable of emitting ultraviolet light at wavelengths known to exhibit antimicrobial activity, such as 185 nm, 254 nm and 265 nm, or at wavelengths known to induce optimal photocatalytic activity in the particular coating used, such as 254 nm for titanium dioxide. A power cord 20 is provided for connection with a suitable source of electrical current.
+
+(18) A fiberoptic bundle is further provided, with each optical fiber having an upper end and a lower end. The upper ends 26 thereof are in direct optical communication with the illumination source 22, and are shown in FIG. 2 as being bundled together within fiberoptic cable harnesses 24. The fibers pass through the endotracheal tube 32 and provide illumination to the photocatalytic coating in one of two ways. Alternatively, the illumination source 22 may be located at the proximal end of the tube 32 (i.e. as opposed to being embedded in tube 32) and have sufficient light source to transmit light through the entire tube.
+
+(19) In the embodiment shown in FIG. 3, the lower ends 36 of the optical fibers are uncoated, and extend axially along the inner wall 44 of the endotracheal tube 32. In this embodiment, the light projects along a substantially radial direction through the walls of the optical fibers. In this embodiment, the photocatalytic coating is transparent, and a UV reflector 38 is disposed between the fibers 36 and the exterior of the tube 32.
+
+(20) Alternatively, as shown in FIGS. 4 and 5A, optical fibers may have different lengths with the lower ends 42 of the optical fibers 40 being directed radially to form point sources of light directed into the lumen of the tube 32. In this embodiment, the fibers are coated throughout their length, and may be attached to or embedded within the wall of the tube 32. In this embodiment, there is no UV reflector disposed in the wall of the tube 32, and the photocatalytic coating need not be transparent. Alternatively, fibers may be located at the proximal end of the tube and transmit the light source to the distal end of the tube.
+
+(21) The tube 32 is rendered self-cleaning and sterilizing by illuminating the photocatalyst, either through decreasing adherence of biomatter to the walls of the tube 32 by UV radiation, by production of substances toxic to bacteria through photocatalytic activity, and/or by irradiation with UV light at wavelengths known to exhibit antimicrobial activity.
+
+(22) When not in use, the suction catheter 18 is preferably removed from the endotracheal tube 38. The suction catheter 14 may be sterilized through irradiation with ultraviolet light externally and/or intraluminally, or by solar or visible light when the photocatalyst has been doped with nitrogen or sulfur. Further, although shown as being applied to an endotracheal tube, it should be understood that the above arrangement may further be used with a tracheostomy tube or the like.
+
+(23) It will be understood that the tube 32 may be rendered self-cleaning and sterilizing through a combination of a hydrophobic surface exhibiting the lotus effect and through a fiberoptic endotracheal tube illuminating a photocatalyst, if desired. Further, it should be understood that the endotracheal tube shown in the Figures is for exemplary purposes only, and that the present invention may be applied to any medical tube. Examples include: arterial line and angiocatheter; nasal cannula; intravenous catheter; PICC Line (peripherally inserted central catheter); ventriculoperitoneal shunting tubing; ear tubes; chest cavity drainage tubes; pericardiocentesis catheter; biliary drainage tube; various gastric (G), nasogastric (NG) and nasojejunal (NJ) tubes for feeding, drainage and irrigation; peritoneal tubing for dialysis, drainage, and irrigation; and other similar medical tubes.
+
+(24) It is to be understood that the present invention is not limited to the embodiments described above, but encompasses any and all embodiments within the scope of the following claims.
+
+Claims
+1. A self-cleaning and sterilizing medical tube, comprising: an elongate tube formed of flexible nano-composite polymer material having an upper portion and a lower portion, the tube defining a lumen, the lower portion being adapted for insertion into a patient body in order to create a passageway; and means for rendering the tube self-cleaning and sterilizing in order to prevent narrowing of the lumen and buildup of mucous and bacteria in the lumen, wherein the means for rendering the tube self-cleaning and sterilizing includes a hydrophobic surface formed by femtosecond laser etched perpendicular lines formed in the surface and exhibiting a lotus effect formed in the lumen of the tube.
+
+2. The self-cleaning and sterilizing medical tube according to claim 1, wherein said hydrophobic surface includes a coating formed from chains of poly (ethylene oxide) disposed in the lumen of said tube.
+
+3. The self-cleaning and sterilizing medical tube according to claim 1, including a light source, wherein said light source comprises a source of ultraviolet light.
+
+4. The self-cleaning and sterilizing medical tube according to claim 3, wherein said source of ultraviolet light emits UV radiation at an antimicrobial wavelength selected from the group consisting of 185 nm, 254 nm, and 265 nm.
+
+5. The self-cleaning and sterilizing medical tube according to claim 3, wherein said light source comprises an LED.
+
+6. The self-cleaning and sterilizing medical tube according to claim 3, wherein said light source comprises an ultraviolet LED.
+
+7. The self-cleaning and sterilizing medical tube according to claim 1, further including fibers extending into the lumen of the tube, the fibers include an uncoated portion extending axially within the lumen of the tube, the uncoated portion emitting light radially into the lumen.
+
+8. The self-cleaning and sterilizing medical tube according to claim 7, further comprising a UV reflector disposed between the uncoated portion of the fibers and an exterior surface of the tube.
+
+9. The self-cleaning and sterilizing medical tube according to claim 2, wherein said photocatalytic coating is transparent.
+
+10. The self-cleaning and sterilizing medical tube according to claim 1, further including fibers extending into the lumen of the tube, wherein the fibers are coated and have different lengths, the fibers having ends directed radially into the lumen of the tube, defining point sources of light.
+
+11. A self-cleaning and sterilizing medical tube, comprising: an elongate tube formed of flexible nano-composite polymer material having an upper portion and a lower portion, the tube defining a lumen, the lower portion being adapted for insertion into a patient's body in order to maintain patentcy of the passageway; and means for rendering the tube self-cleaning and sterilizing in order to prevent narrowing of the lumen and buildup of mucous and bacteria in the lumen, wherein the means for rendering the tube self-cleaning and sterilizing comprises: i) a light source mounted on said tube; ii) a fiberoptic bundle having fibers extending into the lumen; and iii) a photocatalyst coated on the inner surface defining the lumen of the tube.
+
+12. A self-cleaning and sterilizing medical tube, comprising: an elongate tube formed of flexible nano-composite polymer material, the elongate tube including a photocatalytic material having antimicrobial properties incorporated into the tube, the tube having an upper portion and a lower portion, the tube defining a lumen, the lower portion being adapted for insertion into a patient's body in order to maintain patentcy of the passageway; a light source mounted on the tube; a fiberoptic bundle having fibers extending into the lumen, whereby the tube is self-cleaning and sterilizing when exposed to the light source thereby inhibiting the narrowing of the lumen and buildup of mucous and bacteria in the lumen.
+
+13. The self-cleaning and sterilizing endotracheal tube according to claim 12, wherein said light source comprises a source of ultraviolet light.
